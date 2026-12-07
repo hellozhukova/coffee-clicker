@@ -1,0 +1,41 @@
+:root {
+    --color-bg: #241812;
+    --color-panel: #33241B;
+    --color-panel-dark: #1A100B;
+    --color-border: #4A3527;
+    --color-text: #F3E6D3;
+    --color-text-muted: #CDB59A;
+    --color-accent: #F2B544;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--color-bg);
+    color: var(--color-text);
+    font-family: system-ui, sans-serif;
+}
+
+.header {
+    padding: 12px 20px;
+    background: var(--color-panel-dark);
+    border-bottom: 4px solid var(--color-border);
+}
+
+.logo {
+    margin: 0;
+    font-size: 26px;
+    color: var(--color-accent);
+}
+
+.espresso-panel,
+.shop-panel {
+    background: var(--color-panel);
+}
+
+.buildings-panel {
+    background: var(--color-bg);
+}
