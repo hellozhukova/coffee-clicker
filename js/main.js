@@ -11,9 +11,19 @@ function handleEspressoClick() {
     render();
 }
 
+function buyBuilding(building) {
+    if (state.beans < building.cost) {
+        return;
+    }
+
+    state.beans -= building.cost;
+    state.owned[building.id] += 1;
+    render();
+}
+
 espressoButton.addEventListener('click', handleEspressoClick);
 
-createShop();
+createShop(buyBuilding);
 
 render();
 
@@ -26,6 +36,3 @@ console.log('Last building costs:', buildings[buildings.length - 1].cost);
 for (const building of buildings) {
     console.log(`${building.name} gives ${building.beansPerSecond} beans per second`);
 }
-
-window.state = state;
-window.render = render;
