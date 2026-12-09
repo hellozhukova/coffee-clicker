@@ -1,5 +1,5 @@
 import { state } from './state.js';
-import { render } from './ui.js';
+import { render, createShop } from './ui.js';
 
 const gameName = 'Coffee Clicker';
 console.log(`${gameName} is running`);
@@ -13,6 +13,8 @@ function handleEspressoClick() {
 
 espressoButton.addEventListener('click', handleEspressoClick);
 
+createShop();
+
 render();
 
 import { buildings } from './buildings.js';
@@ -24,3 +26,6 @@ console.log('Last building costs:', buildings[buildings.length - 1].cost);
 for (const building of buildings) {
     console.log(`${building.name} gives ${building.beansPerSecond} beans per second`);
 }
+
+window.state = state;
+window.render = render;
