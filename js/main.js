@@ -35,7 +35,7 @@ function tick() {
     const secondsPassed = (now - lastTime) / 1000;
     lastTime = now;
 
-    state.beans = getBeansPerSecond() * secondsPassed;
+    state.beans += getBeansPerSecond() * secondsPassed;
     render();
 }
 
