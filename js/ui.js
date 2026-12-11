@@ -1,7 +1,9 @@
 import { state } from './state.js';
 import { buildings } from './buildings.js';
+import { getBeansPerSecond } from './economy.js';
 
 const beanCountElement = document.querySelector('#bean-count');
+const beansPerSecondElement = document.querySelector('#bean-rate');
 const shopListElement = document.querySelector('#shop-list');
 const shopElements = {};
 
@@ -37,6 +39,7 @@ export function createShop(onBuy) {
 // Render
 export function render() {
     beanCountElement.textContent = Math.floor(state.beans);
+    beansPerSecondElement.textContent = getBeansPerSecond().toFixed(1);
 
     for (const building of buildings) {
         const elements = shopElements[building.id];

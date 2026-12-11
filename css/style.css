@@ -188,3 +188,8 @@ body {
 .shop-item:disabled:hover {
     border-color: var(--color-panel-dark);
 }
+
+.bean-rate {
+    font-size: 14px;
+    color: var(--color-text-muted);
+}
