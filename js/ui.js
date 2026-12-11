@@ -3,7 +3,7 @@ import { buildings } from './buildings.js';
 import { getBeansPerSecond } from './economy.js';
 
 const beanCountElement = document.querySelector('#bean-count');
-const beansPerSecondElement = document.querySelector('#bean-rate');
+const beansPerSecondElement = document.querySelector('#beans-per-second');
 const shopListElement = document.querySelector('#shop-list');
 const shopElements = {};
 
