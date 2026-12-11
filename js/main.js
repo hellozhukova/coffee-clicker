@@ -40,13 +40,3 @@ function tick() {
 }
 
 setInterval(tick, 100);
-
-import { buildings } from './buildings.js';
-
-console.log('How many buildings:', buildings.length);
-console.log('Second building:', buildings[1].name);
-console.log('Last building costs:', buildings[buildings.length - 1].cost);
-
-for (const building of buildings) {
-    console.log(`${building.name} gives ${building.beansPerSecond} beans per second`);
-}
